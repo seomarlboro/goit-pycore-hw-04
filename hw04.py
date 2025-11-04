@@ -58,7 +58,8 @@ def main():
         if command in ["close", "exit"]:
             print("Good bye!")
             break
-        elif command == "hello":
+        # elif command == "hello":
+        elif command in ["hello", "hi", "holla"]:
             print("How can I help you?")
         elif command == "add":
             print(add_contact(args, contacts))
